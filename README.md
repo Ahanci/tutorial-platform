@@ -1,36 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Tutorial Platform
 
-## Getting Started
+My Online lesson platform - TYT, AYT ve LGS sınavlarına hazırlık için profesyonel özel ders platformu.
 
-First, run the development server:
+## Özellikler
+
+- **Ana Sayfa**: Modern ve responsive tasarım ile ders kategorileri
+- **Ders Sayfaları**: Her ders için özel landing page'ler
+- **İletişim Formu**: Öğrenci-öğretmen iletişimi için form
+- **Responsive Tasarım**: Mobil ve desktop uyumlu
+- **SEO Optimizasyonu**: Her sayfa için özel meta etiketleri
+
+## Teknolojiler
+
+- [Next.js 15](https://nextjs.org) - React framework
+- [TypeScript](https://www.typescriptlang.org/) - Type safety
+- [Tailwind CSS](https://tailwindcss.com/) - Styling
+- [Radix UI](https://www.radix-ui.com/) - UI components
+- [React Hook Form](https://react-hook-form.com/) - Form handling
+- [Zod](https://zod.dev/) - Schema validation
+
+## Başlangıç
+
+Development server'ı başlatmak için:
 
 ```bash
 npm run dev
-# or
+# veya
 yarn dev
-# or
+# veya
 pnpm dev
-# or
+# veya
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+[http://localhost:3000](http://localhost:3000) adresini tarayıcınızda açarak sonucu görebilirsiniz.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Proje Yapısı
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+src/
+├── app/                    # Next.js App Router
+│   ├── dersler/           # Ders sayfaları
+│   ├── globals.css        # Global stiller
+│   ├── layout.tsx         # Ana layout
+│   └── page.tsx           # Ana sayfa
+├── components/            # React componentleri
+│   ├── lessons/          # Ders sayfası componentleri
+│   └── ui/               # UI componentleri
+├── data/                 # Örnek veriler
+├── lib/                  # Utility fonksiyonları
+├── services/             # API servisleri
+└── types/                # TypeScript tipleri
+```
 
-## Learn More
+## Ders Sayfaları
 
-To learn more about Next.js, take a look at the following resources:
+Her ders için dinamik sayfalar oluşturulur:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `/dersler/[lesson]/[location]` - Örnek: `/dersler/fizik/sakarya`
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Daha Fazla Bilgi
 
-## Deploy on Vercel
+Next.js hakkında daha fazla bilgi için:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- [Next.js Dokümantasyonu](https://nextjs.org/docs) - Next.js özellikleri ve API'si
+- [Next.js Öğrenin](https://nextjs.org/learn) - İnteraktif Next.js tutorial'ı
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Deploy
+
+Next.js uygulamanızı deploy etmenin en kolay yolu [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) kullanmaktır.
+
+Daha fazla detay için [Next.js deployment dokümantasyonu](https://nextjs.org/docs/app/building-your-application/deploying)'na bakın.
